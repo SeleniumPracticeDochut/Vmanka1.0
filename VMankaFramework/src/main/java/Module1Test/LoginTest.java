@@ -10,4 +10,8 @@ public class LoginTest{
 		System.out.println("pwd txt is enable");
 		
 	}
+	
+	public void lgnBtnTest() {
+		System.out.println("lgn Btn is enable");
+	}
 }
